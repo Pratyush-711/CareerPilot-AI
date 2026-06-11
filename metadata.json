@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "Smart career assistant and job preparation platform offering resume analysis, career chatbot, interview simulator, and personalized roadmaps.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,150 @@
+{
+  "resumes": [],
+  "interviewSessions": [],
+  "roadmaps": [],
+  "activeChat": [
+    {
+      "id": "welcome",
+      "role": "model",
+      "text": "Hello! I am your CareerPilot AI counselor. I can review your resume, run mock interviews, match you with jobs, and design custom learning roadmaps. How can I help you today?",
+      "timestamp": 1781172263789
+    }
+  ],
+  "stats": {
+    "totalAnalyzedResumes": 0,
+    "averageAtsScore": 0,
+    "totalInterviewsSimulated": 0,
+    "totalChatMessages": 1,
+    "topSkillsExtracted": []
+  },
+  "profile": {
+    "name": "Pratyush Manivansh",
+    "title": "Full Stack Web Developer",
+    "email": "pratyushmanivansh711@gmail.com",
+    "phone": "+91 9608042983",
+    "linkedin": "linkedin.com/in/pratyushmanivansh-176a05278",
+    "github": "github.com/Pratyush-711",
+    "summary": "Eager beginner full stack web developer with a solid understanding of Frontend and Backend developing technologies. Developed several personal projects showcasing responsive design and database integration.",
+    "skills": [
+      {
+        "category": "Programming Languages",
+        "tags": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Java"
+        ]
+      },
+      {
+        "category": "Frontend Technologies",
+        "tags": [
+          "React",
+          "Bootstrap",
+          "Responsive Web Design"
+        ]
+      },
+      {
+        "category": "Backend Technologies",
+        "tags": [
+          "Node.js",
+          "Express.js",
+          "RESTful APIs"
+        ]
+      },
+      {
+        "category": "Database",
+        "tags": [
+          "MongoDB",
+          "MySQL"
+        ]
+      },
+      {
+        "category": "DevOps & Cloud",
+        "tags": [
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "Github Actions"
+        ]
+      },
+      {
+        "category": "Artificial Intelligence",
+        "tags": [
+          "AI Fundamentals",
+          "Prompt Engineering",
+          "AI Tools"
+        ]
+      },
+      {
+        "category": "Tools & Platforms",
+        "tags": [
+          "Git",
+          "Github",
+          "VS Code",
+          "IntelliJ IDEA",
+          "Apache NetBeans"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Engineering in Computer Science and Engineering",
+        "institution": "Gnanamani College of Technology, Namakkal, Tamil Nadu",
+        "duration": "2022-2026",
+        "details": "CGPA: 7.688"
+      },
+      {
+        "degree": "HSC",
+        "institution": "St. Jude’s Vidyalaya",
+        "duration": "2020-2022",
+        "details": "Percentage: 61.6%"
+      },
+      {
+        "degree": "SSLC",
+        "institution": "Buddha Woodland School",
+        "duration": "2019-2020",
+        "details": "Percentage: 69.2%"
+      }
+    ],
+    "projects": [
+      {
+        "title": "NEXT-Tech-Website",
+        "description": "Developed a full-stack web application designed to help users find job opportunities across IT domains. The platform connects job seekers with companies by allowing them to browse vacancies, apply online, and receive updates about their application status. Designed an admin panel to monitor job posts, user accounts, reported issues, and overall website activity. Ensured a clean UI with responsive design for seamless usage on mobile and desktop.",
+        "techStack": "HTML, CSS, JavaScript, Node.js, Express.js, MySQL, MongoDB, Git & Github, VS Code",
+        "github": "https://github.com/Pratyush-711/NEXT-Tech-Website"
+      },
+      {
+        "title": "Crowdsourced Local Problem Solver",
+        "description": "A platform where people in a city/locality can report small issues (potholes, broken streetlights, garbage collection delays, etc.). Others can upvote/track progress. Can integrate maps, image uploads, and government API integrations.",
+        "techStack": "HTML, CSS, JavaScript, React.js, React Router, Node.js, Express.js, MongoDB, RESTful API, VS Code",
+        "github": "https://github.com/Pratyush-711/Crowdsourced-Local-Problem-Solver"
+      }
+    ],
+    "experience": [
+      {
+        "role": "Full Stack Web Developer Intern",
+        "company": "CODTECH IT SOLUTIONS",
+        "duration": "18-07-2025 - 18-08-2025",
+        "bullets": [
+          "Completed a 1-month internship focused on Full Stack Web Development.",
+          "Built 3+ Website mini-applications during internship including Chat application & API integration.",
+          "Worked on both frontend and backend technologies, covering the complete software development lifecycle."
+        ]
+      },
+      {
+        "role": "Java Developer Intern",
+        "company": "HCTMM MEDTECH PRIVATE LIMITED",
+        "duration": "20-07-2025 - 20-08-2025",
+        "bullets": [
+          "Completed a 1-month internship focused on Java Development.",
+          "Built 3+ Java mini-applications during internship including Student Management System in Java.",
+          "Focusing on building scalable, efficient, and maintainable software solutions."
+        ]
+      }
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ]
+  }
+}
